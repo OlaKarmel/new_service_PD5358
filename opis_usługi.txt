@@ -5,3 +5,11 @@ Tele-apteka to nowoczesna usługa zdalnej obsługi farmaceutycznej, która umoż
 
 Cele:
 Zwiększenie dostępności usług farmaceutycznych, szczególnie dla osób o ograniczonej mobilności, oraz poprawa komfortu i bezpieczeństwa pacjentów poprzez umożliwienie zdalnego kontaktu ze specjalistą.
+
+Korzyści dla pacjentów:
+
+- Oszczędność czasu dzięki braku konieczności dojazdu.
+
+- Szybszy dostęp do specjalistów.
+
+- Możliwość uzyskania porady z dowolnego miejsca.
