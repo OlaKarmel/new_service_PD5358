@@ -1,0 +1,7 @@
+Nazwa usługi: Tele-apteka
+
+Opis:
+Tele-apteka to nowoczesna usługa zdalnej obsługi farmaceutycznej, która umożliwia pacjentom zamawianie leków na receptę oraz uzyskiwanie profesjonalnych informacji dotyczących ich stosowania — bez konieczności osobistej wizyty w aptece. Pacjenci mogą kontaktować się z farmaceutą za pośrednictwem wideokonferencji, rozmów telefonicznych lub komunikatorów internetowych, co zapewnia wygodę i szybki dostęp do wsparcia.
+
+Cele:
+Zwiększenie dostępności usług farmaceutycznych, szczególnie dla osób o ograniczonej mobilności, oraz poprawa komfortu i bezpieczeństwa pacjentów poprzez umożliwienie zdalnego kontaktu ze specjalistą.
