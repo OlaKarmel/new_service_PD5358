@@ -1,0 +1,11 @@
+Ankieta dla pacjentów:
+
+1. Czy kiedykolwiek korzystałeś z tele-apteki? (tak/nie)
+
+2. Jakie są Twoje główne obawy związane z teleapteką?
+
+3. Czy wolisz teleaptekę zamiast tradycyjnej wizyty w aptece? (tak/nie)
+
+4. Jak oceniasz wygodę korzystania z usług zdalnych? (skala 1–5)
+
+5. Co należałoby poprawić w usłudze teleapteki?
